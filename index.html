@@ -271,6 +271,13 @@ header.top{position:sticky;top:0;z-index:20;background:var(--forest);color:#fff}
 .rv-sources b{color:var(--ink)}
 @media (max-width:520px){.rv-in,.rv-out{padding:18px 14px}.kpis{gap:6px}.kpi{padding:10px 8px}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi b{font-size:1.15rem;white-space:nowrap}.kpi small{white-space:nowrap;font-size:.72rem}.kpi span{font-size:.68rem}.hour li{display:flex;flex-wrap:wrap;gap:6px 8px}.hour li .t{width:40px}.hour li>span:nth-child(2){flex:1 1 calc(100% - 52px)}.hour li .w{margin-left:48px}.rv-sum-top{flex-wrap:wrap}}
 
+.world{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dfe8b0;border-radius:16px;padding:14px 18px;margin:-12px 0 24px;color:var(--forest)}
+.world svg{flex:none}
+.world p{color:var(--ink);font-size:.97rem}
+.eur{font-weight:700;color:var(--forest-2);font-size:1rem;margin-top:-4px;font-variant-numeric:tabular-nums}
+.opt .eur{margin-top:-2px}
+.sum-t td span{display:block;font-size:.82rem;font-weight:600;color:var(--muted)}
+
 /* Tabs nutrition */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .tab{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font:600 .92rem var(--body);cursor:pointer;color:var(--ink)}
@@ -775,10 +782,11 @@ footer a{color:#dfe7dc}
       <h2>Simple, sans engagement</h2>
       <p class="lead">Tu peux arrêter à la fin de n'importe quel mois. Le paiement n'intervient qu'après la discussion avec le coach.</p>
     </div>
+    <div class="world"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5S9.4 5.3 12 2.5z" fill="none" stroke="currentColor" stroke-width="2"/></svg><p><b>Coaching 100 % en ligne, ouvert à tous les pays.</b> Suisse, France, Belgique ou ailleurs : tout se passe dans l'app. Mêmes prix en francs suisses et en euros.</p></div>
     <div class="grid g3">
-      <article class="card"><span class="tag">Pour essayer</span><h3>Première semaine</h3><p class="price">0 <small>CHF</small></p><p>Plan complet et suivi pendant 7 jours pour voir si la méthode te convient.</p></article>
-      <article class="card featured"><span class="badge">Pour démarrer</span><h3>Premier mois</h3><p class="price">30 <small>CHF</small></p><p>Plan personnalisé, app, notes du coach sur tes séances et bilan chaque semaine.</p></article>
-      <article class="card"><span class="tag">Ensuite</span><h3>Suivi mensuel</h3><p class="price">40 <small>CHF / mois</small></p><p>Le même suivi complet, ajusté en continu jusqu'à ton objectif et au-delà.</p></article>
+      <article class="card"><span class="tag">Pour essayer</span><h3>Première semaine</h3><p class="price">0 <small>CHF</small></p><p class="eur">0 €</p><p>Plan complet et suivi pendant 7 jours pour voir si la méthode te convient.</p></article>
+      <article class="card featured"><span class="badge">Pour démarrer</span><h3>Premier mois</h3><p class="price">30 <small>CHF</small></p><p class="eur">ou 30 €</p><p>Plan personnalisé, app, notes du coach sur tes séances et bilan chaque semaine.</p></article>
+      <article class="card"><span class="tag">Ensuite</span><h3>Suivi mensuel</h3><p class="price">40 <small>CHF / mois</small></p><p class="eur">ou 40 € / mois</p><p>Le même suivi complet, ajusté en continu jusqu'à ton objectif et au-delà.</p></article>
     </div>
     <div class="opt-head">
       <h3>Choisis ton niveau de suivi</h3>
@@ -787,21 +795,21 @@ footer a{color:#dfe7dc}
     <div class="grid g3 opts">
       <article class="card opt">
         <span class="tag">Inclus</span><h3>Suivi hebdomadaire</h3>
-        <p class="opt-price">+ 0 <small>CHF</small></p>
+        <p class="opt-price">+ 0 <small>CHF</small></p><p class="eur">+ 0 €</p>
         <div class="wk" aria-hidden="true"><span class="">L</span><span class="">M</span><span class="">M</span><span class="">J</span><span class="">V</span><span class="">S</span><span class="on">D</span></div>
         <p class="opt-when">1 bilan par semaine, <strong>le dimanche</strong></p>
         <p>Le coach relit toute ta semaine et prépare la suivante, avec une explication de ce qui change. Idéal pour la majorité des coureurs.</p>
       </article>
       <article class="card opt">
         <span class="tag">Option</span><h3>Suivi renforcé</h3>
-        <p class="opt-price">+ 15 <small>CHF / mois</small></p>
+        <p class="opt-price">+ 15 <small>CHF / mois</small></p><p class="eur">ou + 15 € / mois</p>
         <div class="wk" aria-hidden="true"><span class="">L</span><span class="">M</span><span class="on">M</span><span class="">J</span><span class="">V</span><span class="">S</span><span class="on">D</span></div>
         <p class="opt-when">2 bilans par semaine, <strong>le mercredi et le dimanche</strong></p>
         <p>Un point en milieu de semaine pour corriger le tir sans attendre : fatigue, imprévu, séance ratée. Utile avant une course ou si ton emploi du temps bouge souvent.</p>
       </article>
       <article class="card opt">
         <span class="tag">Option</span><h3>Suivi quotidien</h3>
-        <p class="opt-price">+ 30 <small>CHF / mois</small></p>
+        <p class="opt-price">+ 30 <small>CHF / mois</small></p><p class="eur">ou + 30 € / mois</p>
         <div class="wk" aria-hidden="true"><span class="on">L</span><span class="on">M</span><span class="on">M</span><span class="on">J</span><span class="on">V</span><span class="on">S</span><span class="on">D</span></div>
         <p class="opt-when">Un retour du coach <strong>chaque jour</strong></p>
         <p>Le coach lit ton journal tous les jours, te répond et adapte la séance du lendemain si besoin. Pour un objectif important ou une reprise après blessure.</p>
@@ -814,9 +822,9 @@ footer a{color:#dfe7dc}
         <table class="sum-t">
           <thead><tr><th>Suivi</th><th>Première semaine</th><th>Premier mois</th><th>Ensuite, par mois</th></tr></thead>
           <tbody>
-            <tr><td>Hebdomadaire</td><td>Offerte</td><td>30 CHF</td><td>40 CHF</td></tr>
-            <tr><td>Renforcé (mercredi + dimanche)</td><td>Offerte</td><td>45 CHF</td><td>55 CHF</td></tr>
-            <tr><td>Quotidien</td><td>Offerte</td><td>60 CHF</td><td>70 CHF</td></tr>
+            <tr><td>Hebdomadaire</td><td>Offerte</td><td>30 CHF<span>30 €</span></td><td>40 CHF<span>40 €</span></td></tr>
+            <tr><td>Renforcé (mercredi + dimanche)</td><td>Offerte</td><td>45 CHF<span>45 €</span></td><td>55 CHF<span>55 €</span></td></tr>
+            <tr><td>Quotidien</td><td>Offerte</td><td>60 CHF<span>60 €</span></td><td>70 CHF<span>70 €</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -1329,7 +1337,8 @@ footer a{color:#dfe7dc}
     <details><summary>Mes horaires changent souvent. Comment faire ?</summary><p>Tu notes tes contraintes dans l'app et le plan de la semaine suivante est construit autour. Une séance ratée n'est pas un échec : elle est déplacée ou remplacée.</p></details>
     <details><summary>Combien de temps faut-il par semaine ?</summary><p>Ça dépend de ton objectif : à partir de 3 séances de 30 à 45 minutes pour débuter, davantage pour préparer un trail long. C'est toi qui indiques ce qui est réaliste.</p></details>
     <details><summary>Faut-il une montre GPS ou un cardiofréquencemètre ?</summary><p>Non. Une montre aide, mais les séances peuvent se faire à la sensation avec le test de la parole.</p></details>
-    <details><summary>Comment se passe le paiement ?</summary><p>Rien n'est payé à l'envoi du questionnaire. Après la discussion avec le coach et la première semaine offerte, tu décides si tu continues : 30 CHF le premier mois, puis 40 CHF par mois, sans engagement. Les options de suivi renforcé (+ 15 CHF) ou quotidien (+ 30 CHF) s'ajoutent si tu les choisis.</p></details>
+    <details><summary>Comment se passe le paiement ?</summary><p>Rien n'est payé à l'envoi du questionnaire. Après la discussion avec le coach et la première semaine offerte, tu décides si tu continues : 30 CHF ou 30 € le premier mois, puis 40 CHF ou 40 € par mois, sans engagement. Les options de suivi renforcé (+ 15 CHF ou 15 €) ou quotidien (+ 30 CHF ou 30 €) s'ajoutent si tu les choisis.</p></details>
+    <details><summary>Je n'habite pas en Suisse, c'est possible ?</summary><p>Oui. Le coaching se fait entièrement à distance, dans l'app et par messages : tu peux t'entraîner en France, en Belgique ou n'importe où. Tu paies en francs suisses ou en euros, selon ce qui t'arrange.</p></details>
     <details><summary>Et si je me blesse ?</summary><p>Tu le signales dans ton journal et le plan est allégé ou mis en pause. Pour une douleur qui persiste, consulte un médecin ou un physiothérapeute : le coaching ne remplace pas un avis médical.</p></details>
     <details><summary>Faut-il installer une application ?</summary><p>Non. L'app Montagnoud s'ouvre dans ton navigateur et peut être ajoutée à l'écran d'accueil de ton téléphone comme une vraie application.</p></details>
   </div>
