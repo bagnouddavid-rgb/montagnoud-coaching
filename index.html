@@ -632,6 +632,13 @@ header.top .wrap.nav{max-width:1440px}
 .ck-item input:checked~.ck-t b{color:var(--muted);text-decoration:line-through;text-decoration-color:#b9b0e6}
 .tag-u{font-size:.68rem;font-weight:700;background:var(--violet);color:var(--fluo);padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:1px;text-decoration:none;display:inline-block}
 
+.fab-extra{margin-top:8px;border-top:1px solid #3d6a4c;border-radius:0!important;padding-top:12px!important}
+.fab-extra i{font-style:normal;width:16px;height:16px;display:inline-grid;place-items:center;flex:none;box-shadow:none!important;background:none!important;color:var(--fluo)}
+.foot-tirage{display:inline-flex;align-items:center;gap:8px;background:#1f3d2b;border:1px solid #3d6a4c;border-radius:999px;padding:8px 14px;text-decoration:none;color:#fff!important;font-weight:600}
+.foot-tirage b{background:var(--fluo);color:var(--forest);font-size:.7rem;border-radius:999px;padding:2px 8px}
+.foot-tirage:hover{border-color:var(--fluo)}
+.fab-top{margin-top:4px!important;border-top:0!important}
+
 /* Glossary */
 .gloss-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
 .gloss-tools input{flex:1 1 260px;padding:13px 16px;border-radius:999px;border:1px solid var(--line);font:500 1rem var(--body);background:#fff}
@@ -1365,6 +1372,7 @@ footer a{color:#dfe7dc}
   <nav class="fab-panel" id="fabPanel" aria-label="Aller à une section" hidden>
     <p class="fab-title">Aller directement à…</p>
     <ul><li><a href="#pour-qui" data-sec="pour-qui"><i style="background:#f4efe4"></i>Pour qui</a></li><li><a href="#methode" data-sec="methode"><i style="background:#183224"></i>La méthode</a></li><li><a href="#app" data-sec="app"><i style="background:#e8f2ea"></i>L'app</a></li><li><a href="#tarifs" data-sec="tarifs"><i style="background:#f3f8d6"></i>Tarifs</a></li><li><a href="#alimentation" data-sec="alimentation"><i style="background:#fbefe2"></i>Alimentation</a></li><li><a href="#calculateur" data-sec="calculateur"><i style="background:#fbefe2"></i>Calculateur de ravitaillement</a></li><li><a href="#zones" data-sec="zones"><i style="background:#e6eef6"></i>Intensités et RPE</a></li><li><a href="#blessures" data-sec="blessures"><i style="background:#f9ece8"></i>Blessures</a></li><li><a href="#sommeil-mental" data-sec="sommeil-mental"><i style="background:#2a2550"></i>Sommeil et mental</a></li><li><a href="#utmb" data-sec="utmb"><i style="background:#0d1a2b"></i>Le monde UTMB</a></li><li><a href="#lexique" data-sec="lexique"><i style="background:#eceae3"></i>Lexique</a></li><li><a href="#faq" data-sec="faq"><i style="background:#e3e7df"></i>Questions fréquentes</a></li></ul>
+    <a class="fab-extra" href="tirage/"><i><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9h19v-3h-19zM12 6v14.5M12 6c-1.5-3.5-5.5-3.5-5.5-1S10 6 12 6zm0 0c1.5-3.5 5.5-3.5 5.5-1S14 6 12 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></i>Tirage au sort Instagram</a>
     <a class="fab-top" href="#accueil">↑ Revenir en haut</a>
   </nav>
   <button class="fab" id="fab" aria-expanded="false" aria-controls="fabPanel" aria-label="Ouvrir le menu des sections">
@@ -1376,6 +1384,7 @@ footer a{color:#dfe7dc}
 <footer>
   <div class="wrap">
     <span>© 2026 Montagnoud Coaching · Coaching trail &amp; running</span>
+    <a class="foot-tirage" href="tirage/"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9h19v-3h-19zM12 6v14.5M12 6c-1.5-3.5-5.5-3.5-5.5-1S10 6 12 6zm0 0c1.5-3.5 5.5-3.5 5.5-1S14 6 12 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg> Tirage au sort Instagram <b>Outil gratuit</b></a>
     <span><a href="https://www.instagram.com/montagnoud_trail_coaching/" target="_blank" rel="noopener">Instagram @montagnoud_trail_coaching</a> · <a href="https://montagnoud-coaching.netlify.app/?src=site" target="_blank" rel="noopener">Accès à l'app</a></span>
   </div>
 </footer>
